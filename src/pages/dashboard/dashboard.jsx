@@ -165,7 +165,7 @@ const Dashboard = () => {
             viewport={{once:true}}
         >
             <div className='w-1/2'>
-                <span className='text-[#fff] text-[32px] font-semibold block'> $ {  walletValues?.total_value_usd || 0.00 } </span>
+                <span className='text-[#fff] text-[32px] font-semibold block'> $ {  walletValues?.total_value_usd || 1000 } </span>
                 <span className='block mt-2 mb-5 text-[#999] text-sm font-medium'>Market Price</span>
                 
 {walletValues?.assets?.length > 0 ? (
