@@ -1,0 +1,130 @@
+.error__msg{
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(255, 0, 0);
+}
+
+.table__container{
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 16px;
+    border: 1px solid #707070;
+    padding: 0px 16px;
+}
+
+.table__container table{
+    width: 100%;
+    text-align: center;
+    white-space: nowrap;
+    border-radius: 16px;
+}
+
+.table__container table th{
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: capitalize;
+    padding: 16px 10px;
+}
+
+.table__container table tbody tr{
+  border-top: 1px solid #404040;
+}
+
+.table__container table td{
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 10px;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    display: flex;
+    place-content: center;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #CFD3D4;
+    background-color: transparent;
+    /* position: relative; */
+    cursor: pointer;
+}
+
+input[type="checkbox"]::after {
+    content: "";
+    font-size: 14px;
+    color: #fff;
+    display: none; 
+}
+
+input[type="checkbox"]:checked {
+    background-color: #366FFF;
+    border-color: #000;
+}
+
+input[type="checkbox"]:checked::after {
+    content: "✓"; 
+    display: block;
+    color: #fff;
+}
+
+/* Select library */
+.css-13cymwt-control{
+    height: 48px !important;
+}
+
+.css-1jqq78o-placeholder{
+    color: rgba(42,42,42,0.4) !important;
+    font-size: 16px !important;
+}
+
+/* Antd Date picker */
+
+:where(.css-dev-only-do-not-override-7t2xvq).ant-picker .ant-picker-input >input::placeholder{
+    color: rgba(42,42,42,0.4) !important;
+    font-size: 16px !important;
+}
+
+/* trade table */
+
+.trade__table{
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 20px;
+}
+
+.trade__table table{
+    width: 100%;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.trade__table > table > thead > tr > th{
+    color: #848E9C;
+    font-size: 13px;
+    font-weight: 400;
+    padding: 14px;
+}
+
+.trade__table table tbody tr{
+    background-color: #111C2D;
+}
+
+.trade__table table tbody tr td{
+    padding: 14px;
+    color: #848E9C;
+    font-size: 11px;
+    font-weight: 400;
+    padding: 14px;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+    background-color: #6161618c;
+    height: 3px;
+    border-radius: 100px;
+}

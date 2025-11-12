@@ -1,0 +1,21 @@
+.login__btn{
+    border-radius: 10px;
+    border: 1px solid #366FFF;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.00) 100%), #366FFF;
+    color: #FFF;
+    font-weight: 500;
+}
+
+.file__nameContent{
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #fff;
+}
+
+
+@media only screen and (max-width: 500px) {
+   .normalView{
+        padding-left: 20px;
+        padding-right: 20px;
+    } 
+}
